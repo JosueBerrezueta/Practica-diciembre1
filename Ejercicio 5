@@ -1,0 +1,15 @@
+import { View, Text, Button, Alert } from 'react-native';
+
+export default function App() {
+  return (
+    <View>
+      <Text>Bienvenidos</Text>
+      <Button title="Oferta académica"
+        onPress={() => Alert.alert('Oferta académica', 'Las ofertas academicas se encuentran aqui')} />
+      <Button title="Horarios"
+        onPress={() => Alert.alert('Horarios', 'Aqui se encuentran tus horarios')} />
+      <Button title="Contacto"
+        onPress={() => Alert.alert('Contacto', 'Aqui estan tus contactos')} />
+    </View>
+  );
+}
